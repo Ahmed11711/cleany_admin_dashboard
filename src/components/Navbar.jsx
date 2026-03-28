@@ -48,13 +48,13 @@ const Navbar = () => {
           ☰
         </button>
         <div>
-          <p className="cyber-navbar-kicker">Control Center</p>
+          {/* <p className="cyber-navbar-kicker">Control Center</p> */}
           <h1 className="cyber-navbar-title">{title}</h1>
         </div>
       </div>
 
       <div className="cyber-navbar-right">
-        <button
+        {/* <button
           className="cyber-icon-button"
           type="button"
           aria-label="Toggle light and dark theme"
@@ -62,7 +62,7 @@ const Navbar = () => {
           title={isLightTheme ? 'Switch to dark theme' : 'Switch to light theme'}
         >
           {isLightTheme ? '🌙' : '☀'}
-        </button>
+        </button> */}
         <button className="cyber-icon-button" type="button" aria-label="Settings">
           ⚙
         </button>
